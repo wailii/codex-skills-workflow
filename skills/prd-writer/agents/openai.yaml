@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD Writer"
+  short_description: "从原始需求到交付级 SRS/PRD 的分阶段写作工作流"
+  default_prompt: "使用 $prd-writer 帮我把原始需求整理成软件规格说明书，并按章节 Gate 逐步输出。项目名称是 [项目名]，版本号是 [版本号]。"

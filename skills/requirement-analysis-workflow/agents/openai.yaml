@@ -1,4 +1,0 @@
-interface:
-  display_name: "需求分析工作流"
-  short_description: "从原始需求到 PRD 的逐步确认工作流（含 Motif）"
-  default_prompt: "使用 $requirement-analysis-workflow 把我提供的原始需求按 Gem0→Gem4 流程逐步输出，并在每步后等待我确认。"
